@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snap Trader AI Lite</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>📈 Snap Trader AI Lite</h1>
+      <p class="subtitle">
+        Upload a stock chart screenshot to get an estimated trade bias, stop loss, and take
+        profit.
+      </p>
+
+      <label class="upload">
+        <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp" />
+        <span>Choose chart image</span>
+      </label>
+
+      <section class="grid">
+        <div class="panel">
+          <h2>Chart + extracted line</h2>
+          <canvas id="chartCanvas" width="900" height="500"></canvas>
+        </div>
+
+        <div class="panel">
+          <h2>Trade setup</h2>
+          <div id="results" class="results empty">Upload a chart to generate setup.</div>
+        </div>
+      </section>
+
+      <p class="warning">Educational use only. Not financial advice.</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
